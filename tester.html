@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="testing.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/18f29dcdf8.js" crossorigin="anonymous"></script>
+    <link rel="icon" type="image" href="images/logo.png">
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Mahakamalesh K</div>
+
+        <ul id="nav-links">
+            <li><a class="active" href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="about">
+
+        <div class="about-text">
+            <h1 style="font-size: 3.5rem;">Hi, I'm <br><span>Mahakamalesh K</span></h1><br>
+            <div class="side-line">
+                <h3>Interested in Backend Developement</h3>
+                <br>
+                <p>
+                    Enthusiastic about backend development and always eager to learn and improve. 
+                    I enjoy exploring new technologies, strengthening my problem-solving skills, 
+                    and building applications that address real-world challenges.
+                </p>
+            </div>
+                <button class="buttons"  onclick="scrollToProjects()">View Projects</button>
+
+        </div>
+
+        <div class="about-img">
+            <img src="images/profile.png">
+        </div>
+
+    </section>
+
+
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+        <div id="skills-container"></div>
+
+        <h2 style="margin-top:4rem;">Tools I Use</h2>
+        <div id="tools-container"></div>
+
+    </section>
+
+    <section style="height: 8rem;"></section>
+
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="filters">
+            <button class="buttons active-filter"  onclick="filterProjects('all')">All</button>
+            <button class="buttons"  onclick="filterProjects('java')">Java</button>
+            <button class="buttons"  onclick="filterProjects('js')">JavaScript</button>
+            <button class="buttons"  onclick="filterProjects('htmlcss')">HTML/CSS</button>
+            <button class="buttons"  onclick="filterProjects('scratch')">Scratch</button>
+            <button class="buttons"  onclick="filterProjects('groupProject')">Group Projects</button>
+        </div>
+
+        <div id="projects-container"></div>
+
+    </section>
+    
+    <section id="contact">
+        <h2>Let's work together</h2>
+        <div id="contactContainer"></div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Mahakamalesh K | <i class="fa-solid fa-location-crosshairs"></i> Tenkasi | All Rights Reserved</p>
+    </footer>
+
+    <script src="testing.js"></script>
+
+</body>
+
+</html>
